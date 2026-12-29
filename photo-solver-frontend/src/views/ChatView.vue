@@ -41,7 +41,7 @@
         <div v-if="dragging" class="drop-overlay">
           <div class="drop-box">
             <el-icon :size="42"><UploadFilled /></el-icon>
-            <div class="drop-title">松开鼠标，上传题目图片</div>
+            <div class="drop-title">松开鼠标，上传图片</div>
             <div class="drop-sub">支持 JPG / PNG / WebP / GIF，单张不超过 10MB</div>
           </div>
         </div>
@@ -60,7 +60,7 @@
         @stop="handleStop"
         @quick="handlePickExample"
       />
-      <p class="footer-note">解析内容由 AI 生成，仅供参考，请自行核对关键步骤</p>
+      <p class="footer-note">解析内容由 AI 生成，仅供参考</p>
     </div>
   </div>
 </template>
