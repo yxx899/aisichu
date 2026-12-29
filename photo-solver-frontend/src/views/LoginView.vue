@@ -31,11 +31,11 @@
     </form>
 
     <p v-if="mode === 'login'">
-      还没有账号？
+      没有账号点这里
       <button type="button" @click="switchMode('register')">立即注册</button>
     </p>
     <p v-else>
-      已经有账号了？
+      已经有账号点这里
       <button type="button" @click="switchMode('login')">返回登录</button>
     </p>
   </div>
